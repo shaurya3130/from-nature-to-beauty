@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From Nature to Beauty — Concept Beauty Commercial</title>
+<meta name="description" content="From Nature to Beauty: a 30-second code-rendered concept beauty commercial with storyboard, editing timeline and voice-over script. By Shaurya Sharma.">
+<link rel="stylesheet" href="css/site.css">
+<style>
+.scene{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;padding:28px 0;border-top:1px solid var(--line)}
+.sthumb{border-radius:12px;overflow:hidden;box-shadow:0 24px 50px -30px rgba(19,37,25,.6)}
+.scene dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 22px;margin:12px 0 0;font-size:14.5px}
+.scene dt{font-weight:700;color:var(--forest);font-size:13px}
+.scene dd{margin:2px 0 0;color:var(--mute)}
+@media(max-width:860px){.scene{grid-template-columns:1fr}.scene dl{grid-template-columns:1fr}}
+.checker .art{background:repeating-conic-gradient(#2a3a30 0 25%,#1f2c24 0 50%) 0 0/22px 22px}
+</style>
+</head>
+<body>
+<header class="nav" id="nav">
+ <a class="brand" href="#top">From Nature to Beauty <small>Project 2</small></a>
+ <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><span></span></button>
+ <nav class="links" id="links"><a href="#overview">Overview</a><a href="#direction">Direction</a><a href="#film-s">Film</a><a href="#storyboard">Storyboard</a><a href="#scenes-s">Scenes</a><a href="#assets">Assets</a><a href="#vo-s">Voice-over</a><a href="#motion">Motion</a><a href="#capcut">Edit plan</a><a href="https://shaurya3130.github.io/ai-design-portfolio/">Portfolio</a></nav>
+</header>
+<main id="top">
+<section class="hero">
+ <div class="wrap hero-top">
+  <div><p class="kick">Project 2 · Cinematic concept commercial</p><h1>From Nature to Beauty</h1><p class="sub">A 30-second AI-assisted beauty film.</p></div>
+  <div>
+   <p class="lede">A complete commercial package for a fictional product, Rose Dew Radiance Elixir: a rendered 1080p film, ten storyboard frames, a scene-by-scene shot list, an editing timeline, voice-over script and a CapCut-ready edit plan.</p>
+   <div class="btns"><a class="btn gold" href="#film-s">Watch the film</a><a class="btn ghost" href="#storyboard">Storyboard</a></div>
+   <p class="disclaim">Self-initiated concept project inspired by Soulflower’s botanical world. Fictional product; not an official Soulflower commercial and not affiliated with or endorsed by Soulflower.</p>
+  </div>
+ </div>
+ <div class="hero-art"><video src="video/from-nature-to-beauty.mp4" poster="video/poster.jpg" autoplay muted loop playsinline aria-label="Film preview, muted"></video></div>
+</section>
+
+<section class="band" id="overview">
+ <div class="wrap">
+  <div class="sh rv"><div><p class="kick">Project overview</p><h2>Nature first, product second, ritual always.</h2></div><p class="lede">The film moves from a dew-covered rose to the ingredients, to the product, to the person’s own quiet moment — so the product feels like the natural next step, not an interruption.</p></div>
+  <div class="facts rv"><div class="fact"><b>30s</b><span>16:9 · 1920 × 1080 · 30 fps</span></div><div class="fact"><b>6</b><span>scenes, 7 transitions</span></div><div class="fact"><b>10</b><span>storyboard frames</span></div><div class="fact"><b>15</b><span>exported visual assets</span></div></div>
+ </div>
+</section>
+
+<section class="band beige" id="direction">
+ <div class="wrap">
+  <div class="sh rv"><div><p class="kick">Creative direction</p><h2>Dawn to dusk in thirty seconds.</h2></div><p class="lede">The light tells the story: cool morning dew, a warm spotlight for the reveal, golden evening for the ritual.</p></div>
+  <div class="cols rv">
+   <div class="card"><h4>Story arc</h4><p>Nature → ingredients → product → detail → ritual → promise. Each scene answers the question the previous one raises.</p></div>
+   <div class="card"><h4>Light &amp; grade</h4><p>Deep forest shadows, warm beige highlights, golden practicals. Blacks lifted slightly toward green for a soft, filmic finish.</p></div>
+   <div class="card"><h4>Camera language</h4><p>Slow push-ins and lateral slides only — no whip pans. Premium means patient.</p></div>
+  </div>
+  <h3 style="margin:56px 0 18px" class="rv">Moodboard</h3>
+  <div class="mood rv">
+   <div class="w2 h2" data-r="mood1"></div>
+   <div class="word" style="background:var(--forest);color:var(--cream)">Dew at dawn</div>
+   <div class="word" style="background:var(--gold2);color:var(--deep)">Golden hour</div>
+   <div class="w2" data-r="mood3"></div>
+   <div class="w2" data-r="mood4"></div>
+   <div class="w2" data-r="mood2"></div>
+   <div class="word" style="background:var(--cream);color:var(--forest)">Quiet luxury</div>
+   <div class="word" style="background:#c25a6b;color:#fff">Rose</div>
+  </div>
+ </div>
+</section>
+
+<section class="band deep" id="film-s">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="label">Final advertisement</span><h2>The film.</h2></div><p class="lede">A real, playable 30-second MP4, rendered frame-by-frame from the code in <code>js/film.js</code>. The music is a temporary score synthesised in code. In the final edit it would be replaced by a licensed track plus a recorded voice-over.</p></div>
+  <div class="player rv"><video id="film" src="video/from-nature-to-beauty.mp4" poster="video/poster.jpg" controls playsinline preload="metadata"></video></div>
+  <p class="vnote">1920 × 1080 · 30 fps · H.264 + AAC · 4.9 MB · <a href="video/from-nature-to-beauty.mp4" style="color:var(--gold2)">open the MP4 file</a></p>
+  <h3 style="margin:44px 0 14px" class="rv">Editing timeline</h3>
+  <p class="small rv">Click any clip to jump the film to that moment. The red playhead follows playback.</p>
+  <div class="tl rv" id="tl"></div>
+ </div>
+</section>
+
+<section class="band" id="storyboard">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="label">Storyboard gallery</span><h2>Ten frames, one story.</h2></div><p class="lede">Key frames pulled straight from the render, so the storyboard and the film always match. Click to enlarge.</p></div>
+  <div class="grid3" id="sb"></div>
+ </div>
+</section>
+
+<section class="band beige" id="scenes-s">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="label">Scene breakdown</span><h2>Shot by shot.</h2></div><p class="lede">Every scene with its timing, camera move, motion graphics, transition, sound and voice-over line.</p></div>
+  <div id="scenes"></div>
+ </div>
+</section>
+
+<section class="band" id="assets">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="label">Generated visual assets</span><h2>The asset kit.</h2></div><p class="lede">Product photography plates, botanical backgrounds, ingredient close-ups, promotional graphics, opening and closing frames, and transparent text overlays, all exported as PNG files in the repository.</p></div>
+  <div class="grid3">
+   <figure class="rv"><button class="art" data-r="heroClean" data-cap="Product hero plate, 16:9"></button><figcaption><h4>Product hero</h4><p>Clean plate, no type, for any format.</p></figcaption></figure>
+   <figure class="rv"><button class="art" data-r="reveal" data-cap="Spotlight reveal plate"></button><figcaption><h4>Spotlight reveal</h4><p>Dramatic product lighting plate.</p></figcaption></figure>
+   <figure class="rv"><button class="art" data-r="macro" data-cap="Botanical background — rose macro"></button><figcaption><h4>Botanical background</h4><p>Rose macro with dew and morning rays.</p></figcaption></figure>
+   <figure class="rv"><button class="art" data-r="ingRose" data-cap="Ingredient close-up — rose"></button><figcaption><h4>Close-up · rose</h4><p>Ingredient plate for social cut-downs.</p></figcaption></figure>
+   <figure class="rv"><button class="art" data-r="ingSaffron" data-cap="Ingredient close-up — saffron"></button><figcaption><h4>Close-up · saffron</h4><p>Crocus with threads and brass bowl.</p></figcaption></figure>
+   <figure class="rv"><button class="art" data-r="ingAloe" data-cap="Ingredient close-up — aloe"></button><figcaption><h4>Close-up · aloe</h4><p>Fan of leaves with a fresh cut slice.</p></figcaption></figure>
+   <figure class="rv"><button class="art" data-r="still" data-cap="Lifestyle still life"></button><figcaption><h4>Ritual still life</h4><p>The lifestyle plate from scene 5.</p></figcaption></figure>
+   <figure class="rv"><button class="art" data-r="opening" data-cap="Opening frame"></button><figcaption><h4>Opening frame</h4><p>The hook, with title.</p></figcaption></figure>
+   <figure class="rv"><button class="art" data-r="closing" data-cap="Closing frame with CTA"></button><figcaption><h4>Closing frame</h4><p>Tagline, product and CTA.</p></figcaption></figure>
+  </div>
+  <div class="grid4" style="margin-top:30px">
+   <figure class="rv"><button class="art" data-r="poster" data-cap="Promotional poster 4:5"></button><figcaption><h4>Poster 4:5</h4><p>Feed promo for the film launch.</p></figcaption></figure>
+   <figure class="rv"><button class="art" data-r="story" data-cap="Story advertisement 9:16"></button><figcaption><h4>Story 9:16</h4><p>Drives views to the full film.</p></figcaption></figure>
+   <div class="checker" style="grid-column:span 2;display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))">
+    <figure class="rv"><button class="art" data-r="ovTitle" data-cap="Text overlay — title (transparent PNG)"></button><figcaption><h4>Overlay · title</h4><p>Transparent PNG.</p></figcaption></figure>
+    <figure class="rv"><button class="art" data-r="ovTag" data-cap="Text overlay — tagline"></button><figcaption><h4>Overlay · tagline</h4><p>Transparent PNG.</p></figcaption></figure>
+    <figure class="rv"><button class="art" data-r="ovCta" data-cap="Text overlay — CTA"></button><figcaption><h4>Overlay · CTA</h4><p>Transparent PNG.</p></figcaption></figure>
+    <figure class="rv"><button class="art" data-r="ovLabel" data-cap="Text overlay — ingredient label"></button><figcaption><h4>Overlay · label</h4><p>Transparent PNG.</p></figcaption></figure>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band forest" id="vo-s">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="label">Voice-over script</span><h2>Sixty words, spoken slowly.</h2></div><p class="lede">Female or male voice, warm and close, around 110 words per minute. No product claims beyond what is on the label.</p></div>
+  <table class="tbl stack rv"><thead><tr><th>Time</th><th>Line</th><th>Direction</th></tr></thead><tbody id="vo"></tbody></table>
+  <div class="btns rv"><button class="btn gold" data-copy="#vo">Copy the script</button></div>
+ </div>
+</section>
+
+<section class="band" id="motion">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="label">Motion graphics concepts</span><h2>Four moves, reused with discipline.</h2></div><p class="lede">Live loops of each technique, playing from the same film code.</p></div>
+  <div class="grid2" id="mg"></div>
+ </div>
+</section>
+
+<section class="band beige" id="capcut">
+ <div class="wrap">
+  <div class="sh rv"><div><span class="label">Production package</span><h2>Editing-ready, CapCut-ready.</h2></div><p class="lede">How the film would be finished with real AI footage and a licensed track. The full plan is in <code>docs/capcut-editing-plan.md</code>.</p></div>
+  <ol class="proc rv" style="margin-top:0">
+   <li><h3>Generate</h3><p>Stills for each scene from the shot prompts; animate 4-second clips with image-to-video (slow push-ins).</p><span class="tool">docs/shot-prompts.md</span></li>
+   <li><h3>Assemble</h3><p>Lay clips on the timeline at the exact in/out points; use this MP4 as an offline reference track.</p><span class="tool">docs/editing-timeline.md</span></li>
+   <li><h3>Animate</h3><p>Keyframe scale 100→107% on scenes 1 and 3; import the transparent text overlays and add an “ease out” to each.</p><span class="tool">assets/text-overlays</span></li>
+   <li><h3>Sound</h3><p>Licensed cinematic ambient track (~72 BPM), SFX on the marked cues, voice-over ducked under music by 10 dB.</p><span class="tool">docs/voiceover-script.md</span></li>
+   <li><h3>Export</h3><p>1080p, 30 fps, high bitrate; plus 9:16 and 1:1 cut-downs and burned-in captions for sound-off viewing.</p><span class="tool">16:9 · 9:16 · 1:1</span></li>
+  </ol>
+  <div class="btns rv" style="margin-top:36px"><a class="btn dark" href="https://shaurya3130.github.io/ai-design-portfolio/">Portfolio</a><a class="btn line" href="https://github.com/shaurya3130/from-nature-to-beauty">Source on GitHub</a></div>
+ </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><p>© 2026 Shaurya Sharma · From Nature to Beauty is a self-initiated concept film inspired by Soulflower. It is not an official commercial and is not affiliated with or endorsed by Soulflower. Rose Dew Radiance Elixir is a fictional product.</p><p>The film is rendered from vector artwork in code (HTML, SVG, JavaScript, headless Chrome and ffmpeg), developed with an AI assistant (Claude) and art-directed by me. The temp music is synthesised in code. <a href="https://shaurya3130.github.io/ai-design-portfolio/">← Main portfolio</a></p></div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Creative viewer"><button class="x" id="lbx" aria-label="Close">×</button><button class="pv" id="lbp" aria-label="Previous">‹</button><div class="frame" id="lbf"></div><p id="lbc"></p><button class="nx" id="lbn" aria-label="Next">›</button></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/art.js"></script><script src="js/site.js"></script><script src="js/film.js"></script><script src="js/project.js"></script>
+</body>
+</html>
